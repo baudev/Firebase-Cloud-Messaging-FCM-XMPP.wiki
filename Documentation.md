@@ -61,6 +61,7 @@ Triggered when a FCM ID has expired.
 - `$newFCMId` - string: new FCM ID in replacement of the `$from` one.
 - `$actions` - Actions: Instance of the Actions class allowing sending messages.
 
+***
 
 ### `FCMStream\Actions`
 
@@ -71,6 +72,8 @@ Send the message passed as parameter.
 - `$message` - Message: Message object that must be sent to the FCM server.
 - `@throws FCMConnectionException`
 - `@throws FCMMessageFormatException`
+
+***
 
 ### `FCMStream\Message`
 
