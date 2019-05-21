@@ -30,6 +30,16 @@ Triggered when a message has been acknowledge by the FCM server.
 - `$messageId` - string: Message ID of the acknowledge message.
 - `$actions` - Actions: Instance of the Actions class allowing sending messages.
 
+#### `onReceipt($from, $messageId, $status, $timestamp, $actions)`
+
+Triggered when a delivery receipt of a message requesting one has been received. This method is reserved for messages sent with the attribute `delivery_receipt_requested` set to `true`. Take care, this method is not supported for messages sent to iOS devices. See [delivery_receipt](https://firebase.google.com/docs/cloud-messaging/xmpp-server-ref#delivery_receipt). 
+
+- `$from` - string: FCM ID of the acknowledge message recipient.
+- `$messageId` - string: Message ID of the acknowledge message.
+- `$status` - string: This parameter specifies the status of the receipt message. It is set to `MESSAGE_SENT_TO_DEVICE` to indicate the device has confirmed its receipt of the original message.
+- `$timestamp` - int: The message sent timestamp.
+- `$actions` - Actions: Instance of the Actions class allowing sending messages.
+
 #### `onReceiveMessage($data, $timeToLive, $from, $messageId, $packageName, $actions)`
 
 Triggered when a message has been received by the server.
