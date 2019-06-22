@@ -77,6 +77,12 @@ Triggered when a FCM ID has expired.
 - `$newFCMId` - string: new FCM ID in replacement of the `$from` one.
 - `$actions` - Actions: Instance of the Actions class allowing sending messages.
 
+#### `onLoop($actions)`
+
+This method is called only if the `enableOnLoopMethod()` method has been called. See [here](#enableonloopmethodmicroseconds) how to define all the micro-seconds it should be called. The method has ben created to allow sending messages and not only responding to received ones.
+
+- `$actions` - Actions: Instance of the Actions class allowing sending messages.
+
 ***
 
 ### `FCMStream\Actions`
