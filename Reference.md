@@ -22,6 +22,12 @@ Launch the connection between the server and the FCM one and start listening.
 
 - `@throws FCMConnectionException`
 
+#### `enableOnLoopMethod($microseconds)` 
+
+Define how often the `onLoop()` method is called (each $microseconds). If this method is not called, the `onLoop()` method will never be called. **⚠️ Warning! The smaller $microseconds value, the more CPU usage will increase.**
+
+- `$microseconds` - int: all combians of microseconds the `onLoop()` method will be called. Default: `150000000` (= 150 seconds)
+
 #### `onSend($from, $messageId, $actions)`
 
 Triggered when a message has been acknowledge by the FCM server.
